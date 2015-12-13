@@ -1,5 +1,3 @@
-## **Error:** expecting an array, a promise or a thenable
-
 The function being called expects a Promise, but is given something different. There are two main reasons why this may occur.
 
 **1. Working with collections (like arrays) but pass a single, non-collection element instead**
